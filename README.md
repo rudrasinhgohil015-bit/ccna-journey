@@ -1,4 +1,3 @@
-# ccna-journey
 # CCNA Journey & Networking Labs 🚀
 
 Welcome to my networking study repository! I am documenting my preparation for the **Cisco CCNA (200-301)** exam and building my foundation in enterprise networking and Git.
